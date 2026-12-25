@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.vs/
+.venv/
+node_modules/
+src/
+resources/
+dist/
+build.ps1
+install-shortcut.ps1
+gangbang.js
