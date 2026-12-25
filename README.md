@@ -2,8 +2,11 @@
 
 > **by aricxoo**
 
-A standalone, self-contained Windows desktop application (**`GaNgBaNg.exe`**) with the **GaNgBaNg** Liquid Glass Quest Dashboard built in.  
+A standalone, self-contained Windows desktop application ([`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest)) with the **GaNgBaNg** Liquid Glass Quest Dashboard built in.  
 It automatically scans your PC for all installed Discord clients, launches and injects the quest engine without restarting your running sessions, verifies that the tool actually started inside Discord, and tracks live quest progress in real time.
+
+> [!TIP]
+> **Download:** Grab the latest release from the [**Releases Page**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) or [**Direct Download `GaNgBaNg.exe`**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest/download/GaNgBaNg.exe).
 
 > [!WARNING]
 > **Disclaimer:** Using automation scripts in Discord may violate Discord's Terms of Service and can lead to account restrictions or enrollment blocks. Use at your own risk.
@@ -12,7 +15,7 @@ It automatically scans your PC for all installed Discord clients, launches and i
 
 ## Key Features
 
-### Desktop Launcher (`GaNgBaNg.exe`)
+### Desktop Launcher ([`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest))
 - **Multi-Client Auto-Scan**: Automatically detects all installed and currently running Discord clients on Windows:
   - **Discord Stable** (`Discord.exe`)
   - **Discord PTB** (`DiscordPTB.exe`)
@@ -20,8 +23,8 @@ It automatically scans your PC for all installed Discord clients, launches and i
   - **Discord Development** (`DiscordDevelopment.exe`)
   - **Vesktop** (`Vesktop.exe`)
 - **No-Restart Guarantee**: Already-running Discord clients are **never** killed or restarted.
-  - If a client has a Chrome DevTools Protocol (CDP) debug port open, `GaNgBaNg.exe` injects silently via WebSocket (`Runtime.evaluate`).
-  - If a client is running without a CDP port, `GaNgBaNg.exe` wakes the window if minimized and injects safely via DevTools Console (`Ctrl+Shift+I`, `Show Console`, `allow pasting`, paste & execute) with window-focus verification and open-DevTools detection.
+  - If a client has a Chrome DevTools Protocol (CDP) debug port open, [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) injects silently via WebSocket (`Runtime.evaluate`).
+  - If a client is running without a CDP port, [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) wakes the window if minimized and injects safely via DevTools Console (`Ctrl+Shift+I`, `Show Console`, `allow pasting`, paste & execute) with window-focus verification and open-DevTools detection.
 - **Potato-PC Safe Boot (Up to 5 Minutes)**:
   - Waits up to **300 seconds (5 minutes)** with a live elapsed timer (`Waiting (1m 15s)...`) for stopped clients to finish updating, logging in, and loading.
   - Checks that Discord's internal `QuestStore` has finished syncing before injecting, and retries up to 3 times if `0` quests appear prematurely right after startup.
@@ -56,8 +59,8 @@ Inside each injected Discord client, **GaNgBaNg** renders a floating translucent
 
 ## How to Use
 
-1. Download **`GaNgBaNg.exe`** from this repository.
-2. Double-click **`GaNgBaNg.exe`**. It automatically scans your PC for Discord clients.
+1. Download [**`GaNgBaNg.exe`**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) from the [**Releases page**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest).
+2. Double-click [**`GaNgBaNg.exe`**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest). It automatically scans your PC for Discord clients.
 3. Click any client row to include or exclude it from the run, then click **`Launch & Inject`**.
 4. Inside each Discord window, select your quests in the **GaNgBaNg** panel and click **`START`**.
 
@@ -77,7 +80,7 @@ Inside each injected Discord client, **GaNgBaNg** renders a floating translucent
 ## Troubleshooting / FAQ
 
 - **Running client shows `Online (Console)` instead of live quest counts:**
-  - Windows/Electron only exposes internal quest counts over CDP (`--remote-debugging-port`). Close that Discord client once and let `GaNgBaNg.exe` launch it, or start it with `--remote-debugging-port=9222` to enable live hover stats.
+  - Windows/Electron only exposes internal quest counts over CDP (`--remote-debugging-port`). Close that Discord client once and let [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) launch it, or start it with `--remote-debugging-port=9222` to enable live hover stats.
 - **Quests stay in `QUEUE` and Console shows `HTTP 429 (Too Many Requests)`:**
   - Discord rate-limits `POST /quests/{id}/enroll` when many quests are auto-enrolled back-to-back. Manually click **Accept Quest** on 2 to 3 quests inside Discord's Quests UI, then click `START` (or turn `Auto-enroll in quests` off).
 - **`Achievement` quest aborted / `127.0.0.1:43210 ERR_CONNECTION_REFUSED`:**
