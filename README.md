@@ -22,9 +22,10 @@ It automatically scans your PC for all installed Discord clients, launches and i
   - **Discord Canary** (`DiscordCanary.exe`)
   - **Discord Development** (`DiscordDevelopment.exe`)
   - **Vesktop** (`Vesktop.exe`)
-- **No-Restart Guarantee**: Already-running Discord clients are **never** killed or restarted.
+- **No-Restart Guarantee + 1-Click `Fix & Relaunch (CDP)`**: Already-running Discord clients are **never** restarted when clicking `Launch & Inject`.
   - If a client has a Chrome DevTools Protocol (CDP) debug port open, [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) injects silently via WebSocket (`Runtime.evaluate`).
-  - If a client is running without a CDP port, [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) wakes the window if minimized and injects safely via DevTools Console (`Ctrl+Shift+I`, `Show Console`, `allow pasting`, paste & execute) with window-focus verification and open-DevTools detection.
+  - If a client is running without a CDP port, [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) automatically enables DevTools in Discord's `settings.json` (`DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOURE_DOING`), wakes the window if minimized, and injects via DevTools Console (supporting docked DevTools).
+  - Need full CDP live stats or using vanilla Discord where DevTools was disabled before launch? Click **`Fix & Relaunch (CDP)`** in the UI to cleanly restart running non-CDP clients with CDP enabled in 1 click.
 - **Potato-PC Safe Boot (Up to 5 Minutes)**:
   - Waits up to **300 seconds (5 minutes)** with a live elapsed timer (`Waiting (1m 15s)...`) for stopped clients to finish updating, logging in, and loading.
   - Checks that Discord's internal `QuestStore` has finished syncing before injecting, and retries up to 3 times if `0` quests appear prematurely right after startup.
@@ -80,7 +81,7 @@ Inside each injected Discord client, **GaNgBaNg** renders a floating translucent
 ## Troubleshooting / FAQ
 
 - **Running client shows `Online (Console)` instead of live quest counts:**
-  - Windows/Electron only exposes internal quest counts over CDP (`--remote-debugging-port`). Close that Discord client once and let [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) launch it, or start it with `--remote-debugging-port=9222` to enable live hover stats.
+  - Windows/Electron only exposes internal quest counts over CDP (`--remote-debugging-port`). Click **`Fix & Relaunch (CDP)`** in [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) to cleanly relaunch it with CDP enabled and unlock live hover stats.
 - **Quests stay in `QUEUE` and Console shows `HTTP 429 (Too Many Requests)`:**
   - Discord rate-limits `POST /quests/{id}/enroll` when many quests are auto-enrolled back-to-back. Manually click **Accept Quest** on 2 to 3 quests inside Discord's Quests UI, then click `START` (or turn `Auto-enroll in quests` off).
 - **`Achievement` quest aborted / `127.0.0.1:43210 ERR_CONNECTION_REFUSED`:**
