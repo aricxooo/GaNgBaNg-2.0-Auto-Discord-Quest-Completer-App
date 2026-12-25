@@ -8,6 +8,12 @@ It automatically scans your PC for all installed Discord clients, launches and i
 > [!TIP]
 > **Download:** Grab the latest release from the [**Releases Page**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) or [**Direct Download `GaNgBaNg.exe`**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest/download/GaNgBaNg.exe).
 
+> [!NOTE]
+> **What's New in `v2.0.0`:**
+> - **1-Click `Fix & Relaunch (CDP)` Button:** Cleanly restarts running non-CDP / vanilla Discord clients with CDP enabled so injection and live quest stats work even if Discord was opened beforehand with DevTools disabled.
+> - **Auto-Enable DevTools & Docked Support:** Automatically sets `DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOURE_DOING` in Discord's `settings.json` and fixes docked DevTools Console injection.
+> - **100% Self-Contained EXE:** `gangbang.js` and the `G` icon are built directly into [`GaNgBaNg.exe`](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) (no external files or source code needed).
+
 > [!WARNING]
 > **Disclaimer:** Using automation scripts in Discord may violate Discord's Terms of Service and can lead to account restrictions or enrollment blocks. Use at your own risk.
 
@@ -62,7 +68,7 @@ Inside each injected Discord client, **GaNgBaNg** renders a floating translucent
 
 1. Download [**`GaNgBaNg.exe`**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest) from the [**Releases page**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest).
 2. Double-click [**`GaNgBaNg.exe`**](https://github.com/aricxooo/GaNgBaNg-2.0-Auto-Discord-Quest-Completer-App/releases/latest). It automatically scans your PC for Discord clients.
-3. Click any client row to include or exclude it from the run, then click **`Launch & Inject`**.
+3. Click any client row to include or exclude it from the run, then click **`Launch & Inject`** (or **`Fix & Relaunch (CDP)`** if a running client has no CDP / DevTools disabled).
 4. Inside each Discord window, select your quests in the **GaNgBaNg** panel and click **`START`**.
 
 ### In-Discord Controls
